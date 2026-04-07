@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+      <h1 class="title">Hello World!</h1>
+      <p id="currentTime"></p>
+      <script src="script.js"></script>
+  </body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScholarSource | Research Simplified</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #3498db;
+            --light: #f4f7f6;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            background-color: var(--light);
+            color: var(--primary);
+        }
+
+        header {
+            background: var(--primary);
+            color: var(--white);
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+
+        nav {
+            background: #fff;
+            padding: 1rem;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: var(--accent);
+            margin-top: 0;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 0.5rem 1rem;
+            text-decoration: none;
+            border-radius: 4px;
+            margin-top: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: var(--primary);
+            color: white;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ScholarSource</h1>
+        <p>Your portal for finding and organizing credible academic literature.</p>
+    </header>
+
+    <nav>
+        <a href="#databases">Databases</a>
+        <a href="#evaluation">How to Evaluate</a>
+        <a href="#citations">Citation Tools</a>
+    </nav>
+
+    <div class="container">
+        
+        <h2 id="databases">Trusted Academic Databases</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Google Scholar</h3>
+                <p>The most broad search engine for scholarly literature across disciplines and sources.</p>
+                <a href="https://scholar.google.com" target="_blank" class="btn">Visit Site</a>
+            </div>
+            <div class="card">
+                <h3>JSTOR</h3>
+                <p>A digital library for scholars, researchers, and students containing digitized back issues of academic journals.</p>
+                <a href="https://www.jstor.org" target="_blank" class="btn">Visit Site</a>
+            </div>
+            <div class="card">
+                <h3>PubMed</h3>
+                <p>Ideal for students in biology and medicine. Comprises more than 35 million citations for biomedical literature.</p>
+                <a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" class="btn">Visit Site</a>
+            </div>
+        </div>
+
+        <hr style="margin: 4rem 0; border: 0; border-top: 1px solid #ccc;">
+
+        <h2 id="evaluation">The CRAAP Test</h2>
+        <p>Before using a source, evaluate it using these criteria:</p>
+        <div class="card">
+            <ul>
+                <li><strong>Currency:</strong> The timeliness of the information.</li>
+                <li><strong>Relevance:</strong> The importance of the information for your needs.</li>
+                <li><strong>Authority:</strong> The source of the information (who is the author?).</li>
+                <li><strong>Accuracy:</strong> The reliability, truthfulness, and correctness of the content.</li>
+                <li><strong>Purpose:</strong> The reason the information exists (to inform, teach, or sell?).</li>
+            </ul>
+        </div>
+
+        <h2 id="citations" style="margin-top: 4rem;">Quick Citation Tools</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>ZoteroBib</h3>
+                <p>A free service that helps you build a bibliography instantly from any computer or device.</p>
+                <a href="https://zbib.org" target="_blank" class="btn">Generate Citations</a>
+            </div>
+            <div class="card">
+                <h3>Purdue OWL</h3>
+                <p>The gold standard for learning how to format APA, MLA, and Chicago style citations.</p>
+                <a href="https://owl.purdue.edu/" target="_blank" class="btn">Style Guides</a>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 ScholarSource Project | Helping students reach higher.</p>
+    </footer>
+
+</body>
+</html>
